@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Blog | Pawvelle</title>
+        <meta name="description" content="The Pawvelle Journal: grooming advice, nutrition notes, style guides and stories from the atelier.">
+        <link rel="icon" href="assets/images/favicon.png" type="image/png">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body class="page--blog" id="top">
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div class="preloader" aria-hidden="true">
+            <div class="preloader__stage">
+                <div class="preloader__trail"><span class="preloader__paw"><svg class="preloader__paw-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M12 10c-1.32 0-1.983.421-2.931 1.924l-.244.398l-.395.688l-.141.254c-.24.434-.571.753-1.139 1.142l-.55.365c-.94.627-1.432 1.118-1.707 1.955c-.124.338-.196.853-.193 1.28C4.7 19.693 5.898 21 7.5 21l.242-.006c.119-.006.234-.017.354-.034l.248-.043l.132-.028l.291-.073l.162-.045l.57-.17l.763-.243l.455-.136c.53-.15.94-.222 1.283-.222c.344 0 .753.073 1.283.222l.455.136l.764.242l.569.171l.312.084q.145.036.273.062l.248.043c.12.017.235.028.354.034L16.5 21c1.602 0 2.8-1.307 2.8-3c0-.427-.073-.939-.207-1.306c-.236-.724-.677-1.223-1.48-1.83l-.257-.19l-.528-.38c-.642-.47-1.003-.826-1.253-1.278l-.27-.485l-.252-.432C14.042 10.403 13.435 10 12 10m7.78-3h-.03c-1.219.02-2.35 1.066-2.908 2.504c-.69 1.775-.348 3.72 1.075 4.333c.256.109.527.163.801.163c1.231 0 2.38-1.053 2.943-2.504c.686-1.774.34-3.72-1.076-4.332A2.05 2.05 0 0 0 19.781 7zM9.025 3c-.112 0-.185.002-.27.015l-.093.016C7.13 3.237 6.265 5.02 6.554 6.886C6.826 8.611 8.016 10 9.474 10l.187-.005l.084-.01l.092-.016c1.533-.206 2.397-1.989 2.108-3.855C11.675 4.387 10.485 3 9.025 3"></path><path d="M14.972 3c-1.459 0-2.647 1.388-2.916 3.113c-.29 1.867.574 3.65 2.174 3.867q.153.02.296.02c1.39 0 2.543-1.265 2.877-2.883l.041-.23c.29-1.867-.574-3.65-2.174-3.867a2 2 0 0 0-.298-.02M4.217 7c-.274 0-.544.054-.797.161c-1.426.615-1.767 2.562-1.078 4.335C2.905 12.947 4.052 14 5.283 14c.274 0 .544-.054.797-.161c1.426-.615 1.767-2.562 1.078-4.335C6.595 8.053 5.448 7 4.217 7"></path></g></svg></span><span class="preloader__paw"><svg class="preloader__paw-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M12 10c-1.32 0-1.983.421-2.931 1.924l-.244.398l-.395.688l-.141.254c-.24.434-.571.753-1.139 1.142l-.55.365c-.94.627-1.432 1.118-1.707 1.955c-.124.338-.196.853-.193 1.28C4.7 19.693 5.898 21 7.5 21l.242-.006c.119-.006.234-.017.354-.034l.248-.043l.132-.028l.291-.073l.162-.045l.57-.17l.763-.243l.455-.136c.53-.15.94-.222 1.283-.222c.344 0 .753.073 1.283.222l.455.136l.764.242l.569.171l.312.084q.145.036.273.062l.248.043c.12.017.235.028.354.034L16.5 21c1.602 0 2.8-1.307 2.8-3c0-.427-.073-.939-.207-1.306c-.236-.724-.677-1.223-1.48-1.83l-.257-.19l-.528-.38c-.642-.47-1.003-.826-1.253-1.278l-.27-.485l-.252-.432C14.042 10.403 13.435 10 12 10m7.78-3h-.03c-1.219.02-2.35 1.066-2.908 2.504c-.69 1.775-.348 3.72 1.075 4.333c.256.109.527.163.801.163c1.231 0 2.38-1.053 2.943-2.504c.686-1.774.34-3.72-1.076-4.332A2.05 2.05 0 0 0 19.781 7zM9.025 3c-.112 0-.185.002-.27.015l-.093.016C7.13 3.237 6.265 5.02 6.554 6.886C6.826 8.611 8.016 10 9.474 10l.187-.005l.084-.01l.092-.016c1.533-.206 2.397-1.989 2.108-3.855C11.675 4.387 10.485 3 9.025 3"></path><path d="M14.972 3c-1.459 0-2.647 1.388-2.916 3.113c-.29 1.867.574 3.65 2.174 3.867q.153.02.296.02c1.39 0 2.543-1.265 2.877-2.883l.041-.23c.29-1.867-.574-3.65-2.174-3.867a2 2 0 0 0-.298-.02M4.217 7c-.274 0-.544.054-.797.161c-1.426.615-1.767 2.562-1.078 4.335C2.905 12.947 4.052 14 5.283 14c.274 0 .544-.054.797-.161c1.426-.615 1.767-2.562 1.078-4.335C6.595 8.053 5.448 7 4.217 7"></path></g></svg></span><span class="preloader__paw"><svg class="preloader__paw-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M12 10c-1.32 0-1.983.421-2.931 1.924l-.244.398l-.395.688l-.141.254c-.24.434-.571.753-1.139 1.142l-.55.365c-.94.627-1.432 1.118-1.707 1.955c-.124.338-.196.853-.193 1.28C4.7 19.693 5.898 21 7.5 21l.242-.006c.119-.006.234-.017.354-.034l.248-.043l.132-.028l.291-.073l.162-.045l.57-.17l.763-.243l.455-.136c.53-.15.94-.222 1.283-.222c.344 0 .753.073 1.283.222l.455.136l.764.242l.569.171l.312.084q.145.036.273.062l.248.043c.12.017.235.028.354.034L16.5 21c1.602 0 2.8-1.307 2.8-3c0-.427-.073-.939-.207-1.306c-.236-.724-.677-1.223-1.48-1.83l-.257-.19l-.528-.38c-.642-.47-1.003-.826-1.253-1.278l-.27-.485l-.252-.432C14.042 10.403 13.435 10 12 10m7.78-3h-.03c-1.219.02-2.35 1.066-2.908 2.504c-.69 1.775-.348 3.72 1.075 4.333c.256.109.527.163.801.163c1.231 0 2.38-1.053 2.943-2.504c.686-1.774.34-3.72-1.076-4.332A2.05 2.05 0 0 0 19.781 7zM9.025 3c-.112 0-.185.002-.27.015l-.093.016C7.13 3.237 6.265 5.02 6.554 6.886C6.826 8.611 8.016 10 9.474 10l.187-.005l.084-.01l.092-.016c1.533-.206 2.397-1.989 2.108-3.855C11.675 4.387 10.485 3 9.025 3"></path><path d="M14.972 3c-1.459 0-2.647 1.388-2.916 3.113c-.29 1.867.574 3.65 2.174 3.867q.153.02.296.02c1.39 0 2.543-1.265 2.877-2.883l.041-.23c.29-1.867-.574-3.65-2.174-3.867a2 2 0 0 0-.298-.02M4.217 7c-.274 0-.544.054-.797.161c-1.426.615-1.767 2.562-1.078 4.335C2.905 12.947 4.052 14 5.283 14c.274 0 .544-.054.797-.161c1.426-.615 1.767-2.562 1.078-4.335C6.595 8.053 5.448 7 4.217 7"></path></g></svg></span><span class="preloader__paw"><svg class="preloader__paw-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M12 10c-1.32 0-1.983.421-2.931 1.924l-.244.398l-.395.688l-.141.254c-.24.434-.571.753-1.139 1.142l-.55.365c-.94.627-1.432 1.118-1.707 1.955c-.124.338-.196.853-.193 1.28C4.7 19.693 5.898 21 7.5 21l.242-.006c.119-.006.234-.017.354-.034l.248-.043l.132-.028l.291-.073l.162-.045l.57-.17l.763-.243l.455-.136c.53-.15.94-.222 1.283-.222c.344 0 .753.073 1.283.222l.455.136l.764.242l.569.171l.312.084q.145.036.273.062l.248.043c.12.017.235.028.354.034L16.5 21c1.602 0 2.8-1.307 2.8-3c0-.427-.073-.939-.207-1.306c-.236-.724-.677-1.223-1.48-1.83l-.257-.19l-.528-.38c-.642-.47-1.003-.826-1.253-1.278l-.27-.485l-.252-.432C14.042 10.403 13.435 10 12 10m7.78-3h-.03c-1.219.02-2.35 1.066-2.908 2.504c-.69 1.775-.348 3.72 1.075 4.333c.256.109.527.163.801.163c1.231 0 2.38-1.053 2.943-2.504c.686-1.774.34-3.72-1.076-4.332A2.05 2.05 0 0 0 19.781 7zM9.025 3c-.112 0-.185.002-.27.015l-.093.016C7.13 3.237 6.265 5.02 6.554 6.886C6.826 8.611 8.016 10 9.474 10l.187-.005l.084-.01l.092-.016c1.533-.206 2.397-1.989 2.108-3.855C11.675 4.387 10.485 3 9.025 3"></path><path d="M14.972 3c-1.459 0-2.647 1.388-2.916 3.113c-.29 1.867.574 3.65 2.174 3.867q.153.02.296.02c1.39 0 2.543-1.265 2.877-2.883l.041-.23c.29-1.867-.574-3.65-2.174-3.867a2 2 0 0 0-.298-.02M4.217 7c-.274 0-.544.054-.797.161c-1.426.615-1.767 2.562-1.078 4.335C2.905 12.947 4.052 14 5.283 14c.274 0 .544-.054.797-.161c1.426-.615 1.767-2.562 1.078-4.335C6.595 8.053 5.448 7 4.217 7"></path></g></svg></span><span class="preloader__paw"><svg class="preloader__paw-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M12 10c-1.32 0-1.983.421-2.931 1.924l-.244.398l-.395.688l-.141.254c-.24.434-.571.753-1.139 1.142l-.55.365c-.94.627-1.432 1.118-1.707 1.955c-.124.338-.196.853-.193 1.28C4.7 19.693 5.898 21 7.5 21l.242-.006c.119-.006.234-.017.354-.034l.248-.043l.132-.028l.291-.073l.162-.045l.57-.17l.763-.243l.455-.136c.53-.15.94-.222 1.283-.222c.344 0 .753.073 1.283.222l.455.136l.764.242l.569.171l.312.084q.145.036.273.062l.248.043c.12.017.235.028.354.034L16.5 21c1.602 0 2.8-1.307 2.8-3c0-.427-.073-.939-.207-1.306c-.236-.724-.677-1.223-1.48-1.83l-.257-.19l-.528-.38c-.642-.47-1.003-.826-1.253-1.278l-.27-.485l-.252-.432C14.042 10.403 13.435 10 12 10m7.78-3h-.03c-1.219.02-2.35 1.066-2.908 2.504c-.69 1.775-.348 3.72 1.075 4.333c.256.109.527.163.801.163c1.231 0 2.38-1.053 2.943-2.504c.686-1.774.34-3.72-1.076-4.332A2.05 2.05 0 0 0 19.781 7zM9.025 3c-.112 0-.185.002-.27.015l-.093.016C7.13 3.237 6.265 5.02 6.554 6.886C6.826 8.611 8.016 10 9.474 10l.187-.005l.084-.01l.092-.016c1.533-.206 2.397-1.989 2.108-3.855C11.675 4.387 10.485 3 9.025 3"></path><path d="M14.972 3c-1.459 0-2.647 1.388-2.916 3.113c-.29 1.867.574 3.65 2.174 3.867q.153.02.296.02c1.39 0 2.543-1.265 2.877-2.883l.041-.23c.29-1.867-.574-3.65-2.174-3.867a2 2 0 0 0-.298-.02M4.217 7c-.274 0-.544.054-.797.161c-1.426.615-1.767 2.562-1.078 4.335C2.905 12.947 4.052 14 5.283 14c.274 0 .544-.054.797-.161c1.426-.615 1.767-2.562 1.078-4.335C6.595 8.053 5.448 7 4.217 7"></path></g></svg></span></div>
+                <div class="preloader__word"><span>P</span><span>a</span><span>w</span><span>v</span><span>e</span><span>l</span><span>l</span><span>e</span></div>
+                <div class="preloader__bar"><span></span></div>
+            </div>
+        </div>
+        <div class="box box--full hide-tablet hide-mobile mainbar hdr-book-grooming">
+                <div class="box box--full hdr-book-grooming__box">
+                    <div class="box box--full hdr-book-grooming__box-2">
+                        <div class="logo hdr-book-grooming__logo"><a class="logo__link" href="index.html"><img class="logo__img" src="assets/images/logo-dark.png" alt="Pawvelle" width="210" height="39"></a></div>
+                    </div>
+                    <div class="box box--full hdr-book-grooming__box-3">
+                        <div class="hdr-book-grooming__navigation item--width-inherit">
+                            <nav class="nav" aria-label="Main">
+                                <ul class="nav__menu">
+                                    <li class="nav__item nav__item--mega">
+                                        <a aria-current="page" class="is-current nav__link" href="index.html">Home</a>
+
+
+                                        <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-sub-7716"><span class="visually-hidden">Home submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                        <!-- <div class="nav__mega" id="hdr-book-grooming-navigation-sub-7716">
+                                            <div class="box box--full mega-homes mega-luxury-pet-boutique">
+                                                <div class="image-box mega-luxury-pet-boutique__image-box mega-home">
+                                                    <a class="image-box__img" href="index.html"><img src="assets/images/demo-luxury-pet-boutique.jpg" alt="Preview of the Luxury Pet Boutique homepage" loading="lazy"></a>
+                                                    <div class="image-box__content">
+                                                        <p class="image-box__title"><a href="index.html">Luxury Pet Boutique</a></p>
+                                                        <p class="image-box__text">Beds, collars &amp; everyday luxuries</p>
+                                                    </div>
+                                                </div>
+                                                <div class="image-box mega-luxury-pet-boutique__image-box-2 mega-home">
+                                                    <a class="image-box__img" href="premium-pet-groomer.html"><img src="assets/images/demo-premium-pet-groomer.jpg" alt="Preview of the Premium Pet Groomer homepage" loading="lazy"></a>
+                                                    <div class="image-box__content">
+                                                        <p class="image-box__title"><a href="premium-pet-groomer.html">Premium Pet Groomer</a></p>
+                                                        <p class="image-box__text">Grooming salon &amp; spa bookings</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div> -->
+                                    </li>
+                                    <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+                                    <li class="nav__item nav__item--has-sub">
+                                        <a class="nav__link" href="services.html">Services</a>
+
+                                        <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-sub-7708"><span class="visually-hidden">Services submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                        <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-sub-7708">
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="services.html">Our Services</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="service-single.html">Single Service</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <li class="nav__item nav__item--has-sub">
+                                        <a class="nav__link" href="collections.html">Collections</a>
+
+                                        <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-sub-7720"><span class="visually-hidden">Collections submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                        <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-sub-7720">
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="collections.html">Our Collections</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="collection-single.html">Single Collection</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <li class="nav__item nav__item--has-sub">
+                                        <a class="nav__link" href="shop.html">Page</a>
+
+                                        <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-sub-7710"><span class="visually-hidden">Pages submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                        <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-sub-7710">
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="team.html">Our Team</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="team-member.html">Single Member</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="pricing.html">Pricing Plans</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="shop.html">Shop</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="faq.html">FAQ</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <li class="nav__item nav__item--has-sub">
+                                        <a class="nav__link" href="blog.html">Blog</a>
+
+                                        <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-sub-7670"><span class="visually-hidden">Blog submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                       <!--  <ul class="nav__sub" id="hdr-book-grooming-navigation-sub-7670">
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="blog-grid.html">Blog Grid</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="blog.html">Blog Right Sidebar</a></li>
+                                            <li class="nav__sub-item"><a class="nav__sub-link" href="single-post.html">Single Article</a></li>
+                                        </ul> -->
+                                    </li>
+                                    <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+                                </ul>
+                            </nav>
+                             <button class="nav-burger" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-panel"><span class="visually-hidden">Open menu</span><span class="nav-burger__line"></span><span class="nav-burger__line"></span><span class="nav-burger__line"></span></button> -->
+                             <div class="offcanvas" id="hdr-book-grooming-navigation-panel" hidden>
+                                <div class="offcanvas__overlay" data-close></div>
+                                <div class="offcanvas__panel" role="dialog" aria-modal="true" aria-label="Menu">
+                                    <div class="offcanvas__head"><a class="offcanvas__logo" href="index.html"><img src="assets/images/logo-light.png" alt="Pawvelle" width="160" height="30"></a><button class="offcanvas__close" type="button" data-close><span class="visually-hidden">Close menu</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button></div> 
+                                    
+
+
+                                    <nav class="nav nav--mobile" aria-label="Mobile">
+                                        <ul class="nav__menu">
+                                            <li class="nav__item">
+                                            <a aria-current="page" class="is-current nav__link" href="index.html">Home</a>
+                                        </li>    
+
+
+                                            <!--<li class="nav__item nav__item--mega">
+                                                <a aria-current="page" class="is-current nav__link" href="index.html">Home</a>
+
+                                                  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-m-sub-7716"><span class="visually-hidden">Home submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                                <!-- <div class="nav__mega" id="hdr-book-grooming-navigation-m-sub-7716">
+                                                    <div class="box box--full mega-homes mega-luxury-pet-boutique">
+                                                        <div class="image-box mega-luxury-pet-boutique__image-box mega-home">
+                                                            <a class="image-box__img" href="index.html"><img src="assets/images/demo-luxury-pet-boutique.jpg" alt="Preview of the Luxury Pet Boutique homepage" loading="lazy"></a>
+                                                            <div class="image-box__content">
+                                                                <p class="image-box__title"><a href="index.html">Luxury Pet Boutique</a></p>
+                                                                <p class="image-box__text">Beds, collars &amp; everyday luxuries</p>
+                                                            </div>
+                                                        </div>
+                                                        <div class="image-box mega-luxury-pet-boutique__image-box-2 mega-home">
+                                                            <a class="image-box__img" href="premium-pet-groomer.html"><img src="assets/images/demo-premium-pet-groomer.jpg" alt="Preview of the Premium Pet Groomer homepage" loading="lazy"></a>
+                                                            <div class="image-box__content">
+                                                                <p class="image-box__title"><a href="premium-pet-groomer.html">Premium Pet Groomer</a></p>
+                                                                <p class="image-box__text">Grooming salon &amp; spa bookings</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div> 
+                                            </li>-->
+                                            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+                                            <li class="nav__item nav__item--has-sub">
+                                                <a class="nav__link" href="services.html">Services</a>
+
+                                                <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-m-sub-7708"><span class="visually-hidden">Services submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                                <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-m-sub-7708">
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="services.html">Our Services</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="service-single.html">Single Service</a></li>
+                                                </ul> -->
+                                            </li>
+                                            <li class="nav__item nav__item--has-sub">
+                                                <a class="nav__link" href="collections.html">Collections</a>
+
+                                                <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-m-sub-7720"><span class="visually-hidden">Collections submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                               <!--  <ul class="nav__sub" id="hdr-book-grooming-navigation-m-sub-7720">
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="collections.html">Our Collections</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="collection-single.html">Single Collection</a></li>
+                                                </ul> -->
+                                            </li>
+                                            <li class="nav__item nav__item--has-sub">
+                                                <a class="nav__link" href="shop.html">Pages</a>
+
+                                                <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-m-sub-7710"><span class="visually-hidden">Pages submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                                <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-m-sub-7710">
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="team.html">Our Team</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="team-member.html">Single Member</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="pricing.html">Pricing Plans</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="shop.html">Shop</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="faq.html">FAQ</a></li>
+                                                </ul> -->
+                                            </li>
+                                            <li class="nav__item nav__item--has-sub">
+                                                <a class="nav__link" href="blog.html">Blog</a>
+
+                                                <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-navigation-m-sub-7670"><span class="visually-hidden">Blog submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button> -->
+                                                <!-- <ul class="nav__sub" id="hdr-book-grooming-navigation-m-sub-7670">
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="blog-grid.html">Blog Grid</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="blog.html">Blog Right Sidebar</a></li>
+                                                    <li class="nav__sub-item"><a class="nav__sub-link" href="single-post.html">Single Article</a></li>
+                                                </ul> -->
+                                            </li>
+                                            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box box--full hdr-book-grooming__box-4">
+                        <div class="search-toggle hdr-book-grooming__search hd-ico">
+                            <button class="icon-button search-toggle__button" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-search"><span class="visually-hidden">Search</span><svg class="icon-button__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"></path></svg></button>
+                            <div class="overlay search-overlay" id="hdr-book-grooming-search" hidden>
+                                <div class="overlay__inner">
+                                    <button class="overlay__close" type="button" data-close><span class="visually-hidden">Close search</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                    <h2 class="overlay__title">What are you looking for?</h2>
+                                    <p class="overlay__subtitle">Type your search below and press enter</p>
+                                    <form class="search-form" action="https://demo.modeltheme.com/pawvelle/html/blog.html" method="get" role="search"><label class="visually-hidden" for="hdr-book-grooming-search-input">Search</label><input class="search-form__input" id="hdr-book-grooming-search-input" type="search" name="s" placeholder="Search beds, collars, treats..." autocomplete="off"><button class="search-form__submit" type="submit">Search</button></form>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="account-toggle hdr-book-grooming__account hd-ico">
+                            <button class="icon-button" type="button" aria-expanded="false" aria-controls="hdr-book-grooming-account"><span class="visually-hidden">Account</span><svg class="icon-button__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"></path></svg></button>
+                            <div class="overlay account-overlay" id="hdr-book-grooming-account" hidden>
+                                <div class="overlay__inner overlay__inner--narrow">
+                                    <button class="overlay__close" type="button" data-close><span class="visually-hidden">Close</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                    <h2 class="overlay__title">Welcome back</h2>
+                                    <p class="overlay__subtitle">Sign in to see your orders and grooming visits.</p>
+                                    <form class="account-form" action="#" method="post" novalidate data-form="login">
+                                        <p class="field"><label class="field__label" for="hdr-book-grooming-account-user">Username or email</label><input class="field__input" id="hdr-book-grooming-account-user" type="text" name="username" autocomplete="username" required></p>
+                                        <p class="field"><label class="field__label" for="hdr-book-grooming-account-pass">Password</label><input class="field__input" id="hdr-book-grooming-account-pass" type="password" name="password" autocomplete="current-password" required></p>
+                                        <p class="field field--inline"><label class="checkbox"><input type="checkbox" name="remember"> <span>Remember me</span></label><a class="account-form__lost" href="contact.html">Lost your password?</a></p>
+                                        <button class="btn btn--block" type="submit">Login</button>
+                                        <p class="form-status" role="status" aria-live="polite"></p>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bag hdr-book-grooming__cart hd-ico">
+                            <a class="icon-button bag__toggle" href="shop.html"><span class="visually-hidden">Bag</span><svg class="icon-button__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.331 8H17.67a2 2 0 0 1 1.977 2.304l-1.255 8.152A3 3 0 0 1 15.426 21H8.574a3 3 0 0 1-2.965-2.544l-1.255-8.152A2 2 0 0 1 6.331 8"></path><path d="M9 11V6a3 3 0 0 1 6 0v5"></path></g></svg><span class="bag__count">2</span></a>
+                            <div class="bag__panel">
+                                <div class="bag__head"><span class="bag__title">Your bag</span><span class="bag__note"><svg class="bag__note-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0m10 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0"></path><path d="M5 17H3v-4M2 5h11v12m-4 0h6m4 0h2v-6h-8m0-5h5l3 5M3 9h4"></path></g></svg>Complimentary insured shipping over $250</span></div>
+                                <ul class="bag__items">
+                                    <li class="bag__item">
+                                        <a class="bag__thumb" href="product.html"><img src="assets/images/velvet-bolster-bed-oxblood.webp" alt="" width="72" height="72" loading="lazy"></a>
+                                        <div class="bag__info"><a class="bag__name" href="product.html">Velvet Bolster Bed</a><span class="bag__variant">Colour: Oxblood</span><span class="bag__line"><span class="bag__qty">1 &times;</span><span class="bag__price">$385</span></span></div>
+                                        <button class="bag__remove" type="button"><span class="visually-hidden">Remove Velvet Bolster Bed</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                    </li>
+                                    <li class="bag__item">
+                                        <a class="bag__thumb" href="product.html"><img src="assets/images/ceramic-dining-set-ivory.webp" alt="" width="72" height="72" loading="lazy"></a>
+                                        <div class="bag__info"><a class="bag__name" href="product.html">Ceramic Dining Set</a><span class="bag__variant">Colour: Ivory</span><span class="bag__line"><span class="bag__qty">1 &times;</span><span class="bag__price">$120</span></span></div>
+                                        <button class="bag__remove" type="button"><span class="visually-hidden">Remove Ceramic Dining Set</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                    </li>
+                                </ul>
+                                <p class="bag__total"><span class="bag__total-label">Subtotal</span><span class="bag__total-value">$505</span></p>
+                                <p class="bag__buttons"><a class="bag__button" href="shop.html">View bag</a><a class="bag__button bag__button--primary" href="shop.html">Checkout</a></p>
+                            </div>
+                        </div>
+                        <div class="button hdr-book-grooming__button"><a class="btn" href="contact.html"><span class="btn__inner"><span class="btn__icon"><svg class="btn__icon-svg" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a3 3 0 1 0 6 0a3 3 0 1 0-6 0m0 10a3 3 0 1 0 6 0a3 3 0 1 0-6 0m5.6-8.4L19 19M8.6 15.4L19 5"></path></svg></span><span class="btn__text">Book Grooming</span></span></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="box box--full hide-desktop mainbar hdr-logo">
+                <div class="box box--full hdr-logo__box">
+                    <div class="logo hdr-logo__logo"><a class="logo__link" href="index.html"><img class="logo__img" src="assets/images/logo-dark.png" alt="Pawvelle" width="210" height="39"></a></div>
+                </div>
+                <div class="box box--full hdr-logo__box-2">
+                    <div class="search-toggle hdr-logo__search hd-ico">
+                        <button class="icon-button search-toggle__button" type="button" aria-expanded="false" aria-controls="hdr-logo-search"><span class="visually-hidden">Search</span><svg class="icon-button__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"></path></svg></button>
+                        <div class="overlay search-overlay" id="hdr-logo-search" hidden>
+                            <div class="overlay__inner">
+                                <button class="overlay__close" type="button" data-close><span class="visually-hidden">Close search</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                <h2 class="overlay__title">What are you looking for?</h2>
+                                <p class="overlay__subtitle">Type your search below and press enter</p>
+                                <form class="search-form" action="https://demo.modeltheme.com/pawvelle/html/blog.html" method="get" role="search"><label class="visually-hidden" for="hdr-logo-search-input">Search</label><input class="search-form__input" id="hdr-logo-search-input" type="search" name="s" placeholder="Search beds, collars, treats..." autocomplete="off"><button class="search-form__submit" type="submit">Search</button></form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bag hdr-logo__cart hd-ico">
+                        <a class="icon-button bag__toggle" href="shop.html"><span class="visually-hidden">Bag</span><svg class="icon-button__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.331 8H17.67a2 2 0 0 1 1.977 2.304l-1.255 8.152A3 3 0 0 1 15.426 21H8.574a3 3 0 0 1-2.965-2.544l-1.255-8.152A2 2 0 0 1 6.331 8"></path><path d="M9 11V6a3 3 0 0 1 6 0v5"></path></g></svg><span class="bag__count">2</span></a>
+                        <div class="bag__panel">
+                            <div class="bag__head"><span class="bag__title">Your bag</span><span class="bag__note"><svg class="bag__note-icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0m10 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0"></path><path d="M5 17H3v-4M2 5h11v12m-4 0h6m4 0h2v-6h-8m0-5h5l3 5M3 9h4"></path></g></svg>Complimentary insured shipping over $250</span></div>
+                            <ul class="bag__items">
+                                <li class="bag__item">
+                                    <a class="bag__thumb" href="product.html"><img src="assets/images/velvet-bolster-bed-oxblood.webp" alt="" width="72" height="72" loading="lazy"></a>
+                                    <div class="bag__info"><a class="bag__name" href="product.html">Velvet Bolster Bed</a><span class="bag__variant">Colour: Oxblood</span><span class="bag__line"><span class="bag__qty">1 &times;</span><span class="bag__price">$385</span></span></div>
+                                    <button class="bag__remove" type="button"><span class="visually-hidden">Remove Velvet Bolster Bed</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                </li>
+                                <li class="bag__item">
+                                    <a class="bag__thumb" href="product.html"><img src="assets/images/ceramic-dining-set-ivory.webp" alt="" width="72" height="72" loading="lazy"></a>
+                                    <div class="bag__info"><a class="bag__name" href="product.html">Ceramic Dining Set</a><span class="bag__variant">Colour: Ivory</span><span class="bag__line"><span class="bag__qty">1 &times;</span><span class="bag__price">$120</span></span></div>
+                                    <button class="bag__remove" type="button"><span class="visually-hidden">Remove Ceramic Dining Set</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button>
+                                </li>
+                            </ul>
+                            <p class="bag__total"><span class="bag__total-label">Subtotal</span><span class="bag__total-value">$505</span></p>
+                            <p class="bag__buttons"><a class="bag__button" href="shop.html">View bag</a><a class="bag__button bag__button--primary" href="shop.html">Checkout</a></p>
+                        </div>
+                    </div>
+                    <div class="hdr-logo__navigation">
+                        <nav class="nav" aria-label="Main">
+                            <ul class="nav__menu">
+                                <li class="nav__item nav__item--mega">
+                                    <a aria-current="page" class="is-current nav__link" href="index.html">Home</a>
+
+
+                                    <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-sub-7716"><span class="visually-hidden">Home submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                    <div class="nav__mega" id="hdr-logo-navigation-sub-7716">
+                                        <div class="box box--full mega-homes mega-luxury-pet-boutique">
+                                            <div class="image-box mega-luxury-pet-boutique__image-box mega-home">
+                                                <a class="image-box__img" href="index.html"><img src="assets/images/demo-luxury-pet-boutique.jpg" alt="Preview of the Luxury Pet Boutique homepage" loading="lazy"></a>
+                                                <div class="image-box__content">
+                                                    <p class="image-box__title"><a href="index.html">Luxury Pet Boutique</a></p>
+                                                    <p class="image-box__text">Beds, collars &amp; everyday luxuries</p>
+                                                </div>
+                                            </div>
+                                            <div class="image-box mega-luxury-pet-boutique__image-box-2 mega-home">
+                                                <a class="image-box__img" href="premium-pet-groomer.html"><img src="assets/images/demo-premium-pet-groomer.jpg" alt="Preview of the Premium Pet Groomer homepage" loading="lazy"></a>
+                                                <div class="image-box__content">
+                                                    <p class="image-box__title"><a href="premium-pet-groomer.html">Premium Pet Groomer</a></p>
+                                                    <p class="image-box__text">Grooming salon &amp; spa bookings</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div> -->
+                                </li>
+                                <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+                               <!--  <li class="nav__item nav__item--has-sub">
+                                    <a class="nav__link" href="services.html">Services</a><button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-sub-7708"><span class="visually-hidden">Services submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                    <ul class="nav__sub" id="hdr-logo-navigation-sub-7708">
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="services.html">Our Services</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="service-single.html">Single Service</a></li>
+                                    </ul>
+                                </li> -->
+                                <li class="nav__item nav__item--has-sub">
+                                    <a class="nav__link" href="collections.html">Collections</a>
+
+                                    <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-sub-7720"><span class="visually-hidden">Collections submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                    <ul class="nav__sub" id="hdr-logo-navigation-sub-7720">
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="collections.html">Our Collections</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="collection-single.html">Single Collection</a></li>
+                                    </ul> -->
+                                </li>
+                                <li class="nav__item nav__item--has-sub">
+                                    <a class="nav__link" href="shop.html">Pages</a>
+
+                                   <!--  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-sub-7710"><span class="visually-hidden">Pages submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                    <ul class="nav__sub" id="hdr-logo-navigation-sub-7710">
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="team.html">Our Team</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="team-member.html">Single Member</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="pricing.html">Pricing Plans</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="shop.html">Shop</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="faq.html">FAQ</a></li>
+                                    </ul> -->
+                                </li>
+                                <li class="nav__item nav__item--has-sub">
+                                    <a class="nav__link" href="blog.html">Blog</a>
+
+                                    <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-sub-7670"><span class="visually-hidden">Blog submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                    <ul class="nav__sub" id="hdr-logo-navigation-sub-7670">
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="blog-grid.html">Blog Grid</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="blog.html">Blog Right Sidebar</a></li>
+                                        <li class="nav__sub-item"><a class="nav__sub-link" href="single-post.html">Single Article</a></li>
+                                    </ul> -->
+                                </li>
+                                <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                        <button class="nav-burger" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-panel"><span class="visually-hidden">Open menu</span><span class="nav-burger__line"></span><span class="nav-burger__line"></span><span class="nav-burger__line"></span></button>
+                        <div class="offcanvas" id="hdr-logo-navigation-panel" hidden>
+                            <div class="offcanvas__overlay" data-close></div>
+                            <div class="offcanvas__panel" role="dialog" aria-modal="true" aria-label="Menu">
+                                <div class="offcanvas__head"><a class="offcanvas__logo" href="index.html"><img src="assets/images/logo-light.png" alt="Pawvelle" width="160" height="30"></a><button class="offcanvas__close" type="button" data-close><span class="visually-hidden">Close menu</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg></button></div>
+                                <nav class="nav nav--mobile" aria-label="Mobile">
+                                    <ul class="nav__menu">
+                                        <li class="nav__item nav__item--mega">
+                                            <a aria-current="page" class="is-current nav__link" href="index.html">Home</a>
+
+                                           <!--  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-m-sub-7716"><span class="visually-hidden">Home submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                            <div class="nav__mega" id="hdr-logo-navigation-m-sub-7716">
+                                                <div class="box box--full mega-homes mega-luxury-pet-boutique">
+                                                    <div class="image-box mega-luxury-pet-boutique__image-box mega-home">
+                                                        <a class="image-box__img" href="index.html"><img src="assets/images/demo-luxury-pet-boutique.jpg" alt="Preview of the Luxury Pet Boutique homepage" loading="lazy"></a>
+                                                        <div class="image-box__content">
+                                                            <p class="image-box__title"><a href="index.html">Luxury Pet Boutique</a></p>
+                                                            <p class="image-box__text">Beds, collars &amp; everyday luxuries</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="image-box mega-luxury-pet-boutique__image-box-2 mega-home">
+                                                        <a class="image-box__img" href="premium-pet-groomer.html"><img src="assets/images/demo-premium-pet-groomer.jpg" alt="Preview of the Premium Pet Groomer homepage" loading="lazy"></a>
+                                                        <div class="image-box__content">
+                                                            <p class="image-box__title"><a href="premium-pet-groomer.html">Premium Pet Groomer</a></p>
+                                                            <p class="image-box__text">Grooming salon &amp; spa bookings</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div> -->
+                                        </li>
+                                        <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+                                        <li class="nav__item nav__item--has-sub">
+                                            <a class="nav__link" href="services.html">Services</a>
+
+                                           <!--  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-m-sub-7708"><span class="visually-hidden">Services submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                            <ul class="nav__sub" id="hdr-logo-navigation-m-sub-7708">
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="services.html">Our Services</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="service-single.html">Single Service</a></li>
+                                            </ul> -->
+                                        </li>
+                                        <li class="nav__item nav__item--has-sub">
+                                            <a class="nav__link" href="collections.html">Collections</a>
+
+                                            <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-m-sub-7720"><span class="visually-hidden">Collections submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                            <ul class="nav__sub" id="hdr-logo-navigation-m-sub-7720">
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="collections.html">Our Collections</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="collection-single.html">Single Collection</a></li>
+                                            </ul> -->
+                                        </li>
+                                        <li class="nav__item nav__item--has-sub">
+                                            <a class="nav__link" href="shop.html">Pages</a>
+
+                                            <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-m-sub-7710"><span class="visually-hidden">Pages submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                            <ul class="nav__sub" id="hdr-logo-navigation-m-sub-7710">
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="team.html">Our Team</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="team-member.html">Single Member</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="pricing.html">Pricing Plans</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="shop.html">Shop</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="faq.html">FAQ</a></li>
+                                            </ul> -->
+                                        </li>
+                                        <li class="nav__item nav__item--has-sub">
+                                            <a class="nav__link" href="blog.html">Blog</a>
+
+                                            <!-- <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="hdr-logo-navigation-m-sub-7670"><span class="visually-hidden">Blog submenu</span><svg class="nav__chevron" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></button>
+                                            <ul class="nav__sub" id="hdr-logo-navigation-m-sub-7670">
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="blog-grid.html">Blog Grid</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="blog-left-sidebar.html">Blog Left Sidebar</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="blog.html">Blog Right Sidebar</a></li>
+                                                <li class="nav__sub-item"><a class="nav__sub-link" href="single-post.html">Single Article</a></li>
+                                            </ul> -->
+                                        </li>
+                                        <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main id="main">
+            <div class="template template--blog">
+                <div class="section-pad">
+                    <div class="wrap entries">
+                        <div class="layout layout--sidebar-right layout--wide-aside">
+                            <div class="layout__main">
+                                <div class="cols-md-1">
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post6-1-1024x650.jpg" alt="The Art of Made-to-Measure: Inside Our Atelier"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Style & Craft</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> The Art of Made-to-Measure: Inside Our Atelier </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>Every made-to-measure coat begins with seven measurements and a conversation.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post5-1-1024x650.jpg" alt="Travelling in Style with Your Pet"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Style & Craft</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> Travelling in Style with Your Pet </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>More hotels, trains and airlines welcome pets than ever before.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post4-1-1024x650.jpg" alt="How to Read a Pet Treat Label Like a Nutritionist"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Care & Wellbeing</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> How to Read a Pet Treat Label Like a Nutritionist </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>Pet treat labels are designed to sell, not to inform.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post3-1-1024x650.jpg" alt="Caring for a Leather Collar That Lasts a Lifetime"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Style & Craft</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> Caring for a Leather Collar That Lasts a Lifetime </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>A full-grain leather collar should outlive the puppy years and look better every season.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post2-1-1024x650.jpg" alt="How to Choose the Right Bed for Your Dog"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Care & Wellbeing</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> How to Choose the Right Bed for Your Dog </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>Dogs sleep twelve to fourteen hours a day, so the bed matters more than any other thing they own.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="entry article">
+                                        <div class="entry__content">
+                                            <div class="entry__media article__media"> <a href="single-post.html"> <img src="assets/images/blog-post1-1-1024x650.jpg" alt="Fear-Free Grooming, Explained by Our Master Groomer"> </a> </div>
+                                            <div class="entry__inner entry__details">
+                                                <div class="entry__metas">
+                                                    <div class="entry__body">
+                                                        <div class="entry__meta entry__cats entry__author"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592-5.592a2.41 2.41 0 0 0 0-3.408l-7.71-7.71A2 2 0 0 0 11.172 3H6a3 3 0 0 0-3 3"></path></g></svg><a href="blog.html" rel="tag">Care & Wellbeing</a> </div>
+                                                        <div class="entry__meta entry__date"> <svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm12-4v4M8 3v4m-4 4h16m-9 4h1m0 0v3"></path></svg> August 21, 2026</div>
+                                                    </div>
+                                                </div>
+                                                <h2 class="h3 entry__title"> <a href="single-post.html"> Fear-Free Grooming, Explained by Our Master Groomer </a> </h2>
+                                                <div class="entry__excerpt">
+                                                    <p>Most dogs and cats are not afraid of being clean.</p>
+                                                </div>
+                                                <div class="entry__more"> <a href="single-post.html" class="entry__more-link"> Read More </a> </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <div class="pagination"> </div>
+                                </div>
+                            </div>
+                            <div class="sidebar sidebar--right layout__aside">
+                                <aside class="widget">
+                                    <div class="widget__text">
+                                        <h3 class="h4"><span class="entry__author">About Us</span></h3>
+                                        <h3 class="h4">Pawvelle Maison</h3>
+                                        <p>A luxury pet boutique and grooming spa on Madison Avenue, New York, since 2012.</p>
+                                        <p class="widget__contact"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><a href="tel:2125550198">(212) 555-0198</a></p>
+                                        <p class="widget__contact"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M22 7.535V17a3 3 0 0 1-2.824 2.995L19 20H5a3 3 0 0 1-2.995-2.824L2 17V7.535l9.445 6.297l.116.066a1 1 0 0 0 .878 0l.116-.066z"></path><path d="M19 4c1.08 0 2.027.57 2.555 1.427L12 11.797l-9.555-6.37a3 3 0 0 1 2.354-1.42L5 4z"></path></g></svg><a href="https://demo.modeltheme.com/cdn-cgi/l/email-protection#19717c7575765969786e6f7c75757c377a7674"><span class="__cf_email__" data-cfemail="4f272a2323200f3f2e38392a23232a612c2022">[email&#160;protected]</span></a></p>
+                                    </div>
+                                </aside>
+                                <aside class="widget">
+                                    <h2 class="h3 widget__title">Categories</h2>
+                                    <ul>
+                                        <li class="widget__item"><a href="blog.html">Care &amp; Wellbeing</a> </li>
+                                        <li class="widget__item"><a href="blog.html">Style &amp; Craft</a> </li>
+                                    </ul>
+                                </aside>
+                                <aside class="widget">
+                                    <h2 class="h3 widget__title">Articles</h2>
+                                    <ul class="recent-posts">
+                                        <li class="recent-posts__item">
+                                            <div class="recent-posts__media"><a href="single-post.html"><img src="assets/images/blog-post6-1-150x150.jpg" alt="The Art of Made-to-Measure: Inside Our Atelier"></a></div>
+                                            <div class="recent-posts__body"><a href="single-post.html" class="recent-posts__title">The Art of Made-to-Measure: Inside Our Atelier</a><span class="recent-posts__date">August 21, 2026</span></div>
+                                        </li>
+                                        <li class="recent-posts__item">
+                                            <div class="recent-posts__media"><a href="single-post.html"><img src="assets/images/blog-post5-1-150x150.jpg" alt="Travelling in Style with Your Pet"></a></div>
+                                            <div class="recent-posts__body"><a href="single-post.html" class="recent-posts__title">Travelling in Style with Your Pet</a><span class="recent-posts__date">August 21, 2026</span></div>
+                                        </li>
+                                        <li class="recent-posts__item">
+                                            <div class="recent-posts__media"><a href="single-post.html"><img src="assets/images/blog-post4-1-150x150.jpg" alt="How to Read a Pet Treat Label Like a Nutritionist"></a></div>
+                                            <div class="recent-posts__body"><a href="single-post.html" class="recent-posts__title">How to Read a Pet Treat Label Like a Nutritionist</a><span class="recent-posts__date">August 21, 2026</span></div>
+                                        </li>
+                                        <li class="recent-posts__item">
+                                            <div class="recent-posts__media"><a href="single-post.html"><img src="assets/images/blog-post3-1-150x150.jpg" alt="Caring for a Leather Collar That Lasts a Lifetime"></a></div>
+                                            <div class="recent-posts__body"><a href="single-post.html" class="recent-posts__title">Caring for a Leather Collar That Lasts a Lifetime</a><span class="recent-posts__date">August 21, 2026</span></div>
+                                        </li>
+                                        <li class="recent-posts__item">
+                                            <div class="recent-posts__media"><a href="single-post.html"><img src="assets/images/blog-post2-1-150x150.jpg" alt="How to Choose the Right Bed for Your Dog"></a></div>
+                                            <div class="recent-posts__body"><a href="single-post.html" class="recent-posts__title">How to Choose the Right Bed for Your Dog</a><span class="recent-posts__date">August 21, 2026</span></div>
+                                        </li>
+                                    </ul>
+                                </aside>
+                                <div class="widget">
+                                    <form role="search" method="get" class="side-search" action="https://demo.modeltheme.com/pawvelle/html/blog.html"> <label> <span class="visually-hidden">Search for:</span> <input type="search" class="side-search__input" placeholder="Search …" value="" name="s"> </label> <input type="submit" class="side-search__submit" value="Search"> </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="site-footer site-footer--default">
+            <div class="box box--boxed ftr-luxury-pet-boutique">
+                <div class="box__inner">
+                    <div class="box box--full ftr-luxury-pet-boutique__box">
+                        <div class="logo ftr-luxury-pet-boutique__logo"><a class="logo__link" href="index.html"><img class="logo__img" src="assets/images/pawvelle-logo-light.png" alt="Pawvelle" width="210" height="39"></a></div>
+                        <div class="heading ftr-luxury-pet-boutique__heading">
+                            <p class="heading__title">A luxury pet boutique and grooming spa on Madison Avenue, New York. Crafted for the ones who share our lives since 2012.</p>
+                        </div>
+                        <div class="icon-text ftr-luxury-pet-boutique__icon-text">
+                            <span class="icon-text__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M18.364 4.636a9 9 0 0 1 .203 12.519l-.203.21l-4.243 4.242a3 3 0 0 1-4.097.135l-.144-.135l-4.244-4.243A9 9 0 0 1 18.364 4.636M12 8a3 3 0 1 0 0 6a3 3 0 0 0 0-6"></path></svg></span>
+                            <p class="icon-text__title">418 Madison Avenue, New York, NY 10017</p>
+                        </div>
+                        <div class="icon-text ftr-luxury-pet-boutique__icon-text-2"><a class="icon-text__link" href="tel:2125550198"><span class="icon-text__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M9 3a1 1 0 0 1 .877.519l.051.11l2 5a1 1 0 0 1-.313 1.16l-.1.068l-1.674 1.004l.063.103a10 10 0 0 0 3.132 3.132l.102.062l1.005-1.672a1 1 0 0 1 1.113-.453l.115.039l5 2a1 1 0 0 1 .622.807L21 15v4c0 1.657-1.343 3-3.06 2.998C9.361 21.477 2.522 14.638 2 6a3 3 0 0 1 2.824-2.995L5 3z"></path></svg></span><p class="icon-text__title">(212) 555-0198</p></a></div>
+                        <div class="icon-text ftr-luxury-pet-boutique__icon-text-3"><a class="icon-text__link" href="https://demo.modeltheme.com/cdn-cgi/l/email-protection#620a070e0e0d2212031514070e0e074c010d0f"><span class="icon-text__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><g fill="currentColor"><path d="M22 7.535V17a3 3 0 0 1-2.824 2.995L19 20H5a3 3 0 0 1-2.995-2.824L2 17V7.535l9.445 6.297l.116.066a1 1 0 0 0 .878 0l.116-.066z"></path><path d="M19 4c1.08 0 2.027.57 2.555 1.427L12 11.797l-9.555-6.37a3 3 0 0 1 2.354-1.42L5 4z"></path></g></svg></span><p class="icon-text__title"><span class="__cf_email__" data-cfemail="9af2fff6f6f5daeafbedecfff6f6ffb4f9f5f7">[email&#160;protected]</span></p></a></div>
+                    </div>
+                    <div class="box box--full ftr-luxury-pet-boutique__box-2">
+                        <div class="heading ftr-luxury-pet-boutique__heading-2">
+                            <h3 class="h4 heading__title">Boutique</h3>
+                        </div>
+                        <div class="icon-list ftr-luxury-pet-boutique__icon-list">
+                            <ul class="icon-list__items">
+                                <li class="icon-list__item"><a href="shop.html"><span class="icon-list__text">Beds & Home</span></a></li>
+                                <li class="icon-list__item"><a href="shop.html"><span class="icon-list__text">Collars & Accessories</span></a></li>
+                                <li class="icon-list__item"><a href="shop.html"><span class="icon-list__text">Gourmet Treats</span></a></li>
+                                <li class="icon-list__item"><a href="shop.html"><span class="icon-list__text">Grooming Care</span></a></li>
+                                <li class="icon-list__item"><a href="shop.html"><span class="icon-list__text">Shop All</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box box--full ftr-luxury-pet-boutique__box-3">
+                        <div class="heading ftr-luxury-pet-boutique__heading-3">
+                            <h3 class="h4 heading__title">Maison</h3>
+                        </div>
+                        <div class="icon-list ftr-luxury-pet-boutique__icon-list-2">
+                            <ul class="icon-list__items">
+                                <li class="icon-list__item"><a href="about.html"><span class="icon-list__text">About Us</span></a></li>
+                                <li class="icon-list__item"><a href="team.html"><span class="icon-list__text">Our Team</span></a></li>
+                                <li class="icon-list__item"><a href="services.html"><span class="icon-list__text">Services</span></a></li>
+                                <li class="icon-list__item"><a href="pricing.html"><span class="icon-list__text">Maison Club</span></a></li>
+                                <li class="icon-list__item"><a href="blog.html"><span class="icon-list__text">Journal</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box box--full ftr-luxury-pet-boutique__box-4">
+                        <div class="heading ftr-luxury-pet-boutique__heading-4">
+                            <h3 class="h4 heading__title">Client Care</h3>
+                        </div>
+                        <div class="icon-list ftr-luxury-pet-boutique__icon-list-3">
+                            <ul class="icon-list__items">
+                                <li class="icon-list__item"><a href="contact.html"><span class="icon-list__text">Book Grooming</span></a></li>
+                                <li class="icon-list__item"><a href="faq.html"><span class="icon-list__text">FAQ</span></a></li>
+                                <li class="icon-list__item"><a href="faq.html"><span class="icon-list__text">Shipping & Returns</span></a></li>
+                                <li class="icon-list__item"><a href="contact.html"><span class="icon-list__text">Privacy Policy</span></a></li>
+                                <li class="icon-list__item"><a href="contact.html"><span class="icon-list__text">Contact</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box box--boxed ftr-pawvelle-2026-modeltheme">
+                <div class="box__inner">
+                    <div class="box box--full ftr-pawvelle-2026-modeltheme__box">
+                        <div class="heading ftr-pawvelle-2026-modeltheme__heading">
+                            <p class="heading__title">S@fi,s Design© 2026. All rights reserved.</p>
+                        </div>
+                    </div>
+                    <div class="box box--full ftr-pawvelle-2026-modeltheme__box-2">
+                        <div class="social ftr-pawvelle-2026-modeltheme__social-icons">
+                            <ul class="social__list">
+                                <li class="social__item"><a class="social__link social-icons__item--1" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg class="social__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M16 3a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm-4 5a4 4 0 0 0-3.995 3.8L8 12a4 4 0 1 0 4-4m4.5-1.5a1 1 0 0 0-.993.883l-.007.127a1 1 0 0 0 1.993.117L17.5 7.5a1 1 0 0 0-1-1"></path></svg><span class="visually-hidden">Instagram</span></a></li>
+                                <li class="social__item"><a class="social__link social-icons__item--2" href="https://www.pinterest.com/" target="_blank" rel="noopener"><svg class="social__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M17 3.34a10 10 0 0 1-8.512 18.023l2.364-5.315A3.5 3.5 0 0 0 13.25 17c2.708 0 4.75-2.089 4.75-5a6 6 0 1 0-11.64 2.041a1 1 0 1 0 1.88-.682a4 4 0 1 1 7.76-1.36C16 13.817 14.844 15 13.25 15c-.609 0-1.153-.361-1.478-1.022l1.142-2.572a1 1 0 0 0-1.828-.812l-4.392 9.882A10 10 0 0 1 2 12l.005-.324A10 10 0 0 1 17 3.34"></path></svg><span class="visually-hidden">Pinterest</span></a></li>
+                                <li class="social__item"><a class="social__link social-icons__item--3" href="https://www.facebook.com/" target="_blank" rel="noopener"><svg class="social__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M18 2a1 1 0 0 1 .993.883L19 3v4a1 1 0 0 1-.883.993L18 8h-3v1h3a1 1 0 0 1 .991 1.131l-.02.112l-1 4a1 1 0 0 1-.858.75L17 15h-2v6a1 1 0 0 1-.883.993L14 22h-4a1 1 0 0 1-.993-.883L9 21v-6H7a1 1 0 0 1-.993-.883L6 14v-4a1 1 0 0 1 .883-.993L7 9h2V8a6 6 0 0 1 5.775-5.996L15 2z"></path></svg><span class="visually-hidden">Facebook</span></a></li>
+                                <li class="social__item"><a class="social__link social-icons__item--4" href="https://www.tiktok.com/" target="_blank" rel="noopener"><svg class="social__icon" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true"><path fill="currentColor" d="M16.083 2H12a1 1 0 0 0-1 1v11.5a1.5 1.5 0 1 1-2.519-1.1l.12-.1A1 1 0 0 0 9 12.5V8.174A1 1 0 0 0 7.77 7.2A7.5 7.5 0 0 0 9.5 22l.243-.005A7.5 7.5 0 0 0 17 14.5v-2.7l.311.153c1.122.53 2.333.868 3.59.993A1 1 0 0 0 22 11.95V7.917a1 1 0 0 0-.834-.986a5.005 5.005 0 0 1-4.097-4.096A1 1 0 0 0 16.083 2"></path></svg><span class="visually-hidden">Tiktok</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <a class="back-to-top" href="#top"><span class="visually-hidden">Back to top</span><svg class="back-to-top__paw" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" focusable="false"><g class="back-to-top__toe back-to-top__toe--1"><ellipse cx="12.5" cy="27" rx="6.4" ry="8.4" transform="rotate(-22 12.5 27)"></ellipse></g><g class="back-to-top__toe back-to-top__toe--2"><ellipse cx="24" cy="13.5" rx="6.9" ry="9" transform="rotate(-8 24 13.5)"></ellipse></g><g class="back-to-top__toe back-to-top__toe--3"><ellipse cx="40" cy="13.5" rx="6.9" ry="9" transform="rotate(8 40 13.5)"></ellipse></g><g class="back-to-top__toe back-to-top__toe--4"><ellipse cx="51.5" cy="27" rx="6.4" ry="8.4" transform="rotate(22 51.5 27)"></ellipse></g><path class="back-to-top__pad" d="M32 30c-7 0-11 5-14.5 10.5C14 46 12 50 14.5 54.5 17 59 22.5 59 26 57.5c2.5-1 4-1.5 6-1.5s3.5.5 6 1.5c3.5 1.5 9 1.5 11.5-3 2.5-4.5.5-8.5-3-14C43 35 39 30 32 30z"></path><path class="back-to-top__arrow" d="M25.5 48l6.5-6.5 6.5 6.5"></path></svg></a>
+        <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/main.js" defer></script>
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61fa67e38761ed4',t:'MTc5NTkzNDczNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='../../cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/maind2a9.js?ray=a61fa67e38761ed4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+
+</html>
